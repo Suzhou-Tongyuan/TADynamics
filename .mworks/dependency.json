@@ -1,4 +1,4 @@
 {
-  "modelicaVersion": "",
-  "dependencies": []
+  "modelicaVersion": "3.2.3",
+  "dependencies": [{"libName":"TYBase","projectId":"1354","scope":"PUBLIC","version":""}]
 }
